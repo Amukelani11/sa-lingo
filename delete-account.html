@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Account &amp; Data — SA Lingo</title>
+  <meta name="description" content="Permanently delete your SA Lingo account and associated data instantly inside the app or via our web deletion request form. Completed within 30 days.">
+  <meta name="theme-color" content="#6C47FF">
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="apple-touch-icon" href="./assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="legal-page">
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand-link" href="./index.html" aria-label="SA Lingo Home">
+        <img class="brand-icon" src="./assets/icon.png" alt="SA Lingo icon" width="38" height="38">
+        <span>SA Lingo</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html#languages">Languages</a>
+        <a href="./index.html#features">Features</a>
+        <a href="./index.html#reviewers">Native Reviewers</a>
+        <a href="./support.html">Support</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="./index.html#beta">Join Beta</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./support.html">Support</a>
+      <a href="./delete-account.html">Delete Account &amp; Data</a>
+    </nav>
+  </header>
+
+  <section class="legal-hero danger-accent">
+    <div class="container-narrow">
+      <div class="legal-badge">SA Lingo &bull; Account &amp; Data Deletion</div>
+      <h1>Delete Your Account &amp; Data</h1>
+      <p>You are always in control of your data. Delete your SA Lingo account instantly inside the app, or submit a web deletion request below and we will permanently erase your records within 30 days.</p>
+      <div class="legal-meta">App: SA Lingo (com.salingo.app) &bull; SLA: Instant in-app / Within 30 days via web request</div>
+    </div>
+  </section>
+
+  <main class="legal-main">
+    <!-- Option A: Instant In-App Deletion -->
+    <section class="legal-card" aria-labelledby="option-a">
+      <h2 id="option-a">Option A: Instant In-App Deletion (Fastest)</h2>
+      <p>If you still have SA Lingo installed on your iPhone or Android device and signed in with Apple or Google, you can permanently delete your account immediately:</p>
+
+      <ol class="step-list">
+        <li>
+          <span class="step-num">1</span>
+          <span>Open <strong>SA Lingo</strong> and tap the <strong>Profile</strong> tab.</span>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <span>Tap <strong>Settings</strong> (gear icon) and open <strong>Account</strong>.</span>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <span>Tap <strong>Delete account</strong> and confirm permanent deletion.</span>
+        </li>
+      </ol>
+
+      <div class="callout callout-emerald">
+        <strong>Path summary:</strong> <code>Profile &rarr; Settings &rarr; Account &rarr; Delete account</code>. Your SA Lingo account, synced cloud progress, and push notification tokens are erased immediately upon confirmation.
+      </div>
+
+      <p><strong>No account created?</strong> If you used SA Lingo locally without signing in, your learning history stays only on your device — simply clear app storage or uninstall SA Lingo to remove it completely.</p>
+    </section>
+
+    <!-- Option B: Web Deletion Request Form -->
+    <section class="legal-card" aria-labelledby="option-b">
+      <h2 id="option-b">Option B: Web Deletion Request Form</h2>
+      <p>Already uninstalled the app, or want to remove submitted native speaker voice recordings, beta waitlist emails, or phrase feedback? Fill out the form below to generate a prefilled deletion request to our privacy team at <a href="mailto:kgahliso.maduna1@gmail.com">kgahliso.maduna1@gmail.com</a>.</p>
+
+      <form class="form-grid" id="deletionForm">
+        <div class="form-field">
+          <label for="delEmail">Account or Contact Email Address *</label>
+          <input id="delEmail" name="email" type="email" required placeholder="you@example.com (or Apple Hide My Email relay)">
+        </div>
+
+        <div class="form-field">
+          <label for="delScope">What would you like us to delete? *</label>
+          <select id="delScope" name="scope" required>
+            <option value="Full SA Lingo Account & Synced Cloud Data (Apple/Google Sign-In)">Full SA Lingo Account &amp; Synced Cloud Data (Apple / Google Sign-In)</option>
+            <option value="Full Account + Optional Native Speaker Voice Recordings">Full Account + Submitted Native Speaker Voice Recordings</option>
+            <option value="Native Speaker Voice Recordings Only (Keep or No Account)">Submitted Native Speaker Voice Recordings Only</option>
+            <option value="Waitlist Email / Phrase Feedback Only">Beta Waitlist Email or Phrase Feedback Only</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="delMethod">Sign-In Method (if applicable)</label>
+          <select id="delMethod" name="method">
+            <option value="Sign in with Apple">Sign in with Apple</option>
+            <option value="Sign in with Google">Sign in with Google</option>
+            <option value="No account (Local only / Contributor / Waitlist)">No account (Local only / Contributor / Waitlist)</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="delNotes">Helpful Details (Optional)</label>
+          <textarea id="delNotes" name="notes" rows="3" placeholder="Optional: contributor display name, language recorded (e.g., isiZulu), or approximate date so we can locate any voice recordings quickly."></textarea>
+        </div>
+
+        <label class="checkbox-row">
+          <input id="delConfirm" type="checkbox" required>
+          <span>I understand that account and cloud progress deletion is <strong>permanent and irreversible</strong>, and cannot be undone once processed.</span>
+        </label>
+
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <button class="btn btn-danger" type="submit">Prepare Deletion Request Email</button>
+          <a class="btn btn-secondary" href="mailto:kgahliso.maduna1@gmail.com?subject=SA%20Lingo%20Account%20Deletion%20Request">Open Direct Email</a>
+        </div>
+      </form>
+
+      <div class="confirmation-box" id="confirmationBox" role="status" aria-live="polite">
+        <strong style="display:block;font-size:1.02rem;margin-bottom:6px;">Deletion request prepared!</strong>
+        <p style="margin:0 0 10px;color:var(--ink-secondary);">
+          Your email app should open with a prefilled request addressed to <strong>kgahliso.maduna1@gmail.com</strong>. Once you hit <strong>Send</strong>, we will confirm receipt and permanently complete deletion within <strong>30 days</strong>.
+        </p>
+        <p style="margin:0 0 12px;font-size:0.88rem;color:var(--ink-secondary);">
+          If your mail app did not open automatically, click the button below or send the email manually with subject <code>SA Lingo Account Deletion Request</code>:
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a class="btn btn-primary btn-sm" id="fallbackMailto" href="mailto:kgahliso.maduna1@gmail.com?subject=SA%20Lingo%20Account%20Deletion%20Request">Open Prefilled Email Again</a>
+          <button class="btn btn-secondary btn-sm" id="copyRequestBtn" type="button">Copy Request Details</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exactly What Is Deleted & Retention SLA -->
+    <section class="legal-card" aria-labelledby="what-deleted">
+      <h2 id="what-deleted">What Gets Deleted &amp; Completion Timeline</h2>
+      <p>We believe in complete transparency about every piece of data associated with your SA Lingo account:</p>
+
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>Action Taken</th>
+              <th>Timeline</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Account Profile</strong><br>(Apple / Google Sign-In ID, email, display name)</td>
+              <td>Permanently deleted from authentication and database records.</td>
+              <td>Immediate in-app / within 30 days via web request</td>
+            </tr>
+            <tr>
+              <td><strong>Cloud-Synced Progress</strong><br>(XP, streaks, completed lessons, unlocked badges)</td>
+              <td>Permanently erased with no recovery option.</td>
+              <td>Immediate in-app / within 30 days via web request</td>
+            </tr>
+            <tr>
+              <td><strong>Push Notification Tokens</strong><br>(Reminder registration tokens)</td>
+              <td>Permanently deleted; all SA Lingo notifications stop.</td>
+              <td>Immediate in-app / within 30 days via web request</td>
+            </tr>
+            <tr>
+              <td><strong>Native Speaker Reviewer Recordings</strong><br>(Optional 18+ submitted audio clips &amp; notes)</td>
+              <td>Permanently removed from active app playback and cloud storage when requested.</td>
+              <td>Confirmed &amp; completed within 30 days</td>
+            </tr>
+            <tr>
+              <td><strong>Local On-Device Data</strong><br>(Offline progress &amp; on-device speaking clips)</td>
+              <td>Cleared when deleting in-app, clearing app storage, or uninstalling SA Lingo.</td>
+              <td>Immediate on your device</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-warning" style="margin-top:18px;">
+        <strong>30-Day Deletion Guarantee:</strong> All verified web and email deletion requests are acknowledged and permanently completed within <strong>30 calendar days</strong>. Anonymous, aggregated crash statistics that cannot identify you are not linked to your account.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img class="brand-icon" src="./assets/icon.png" alt="SA Lingo icon" width="38" height="38">
+          <div>
+            <strong>SA Lingo</strong>
+            <span>A new conversation starts here.</span>
+          </div>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="./index.html">Home</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms of Service</a>
+          <a href="./support.html">Support</a>
+          <a href="./delete-account.html">Delete Account &amp; Data</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SA Lingo &middot; Made in South Africa</span>
+        <span>Privacy Contact: <a href="mailto:kgahliso.maduna1@gmail.com">kgahliso.maduna1@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var navToggle = document.getElementById('navToggle');
+      var mobileMenu = document.getElementById('mobileMenu');
+      if (navToggle && mobileMenu) {
+        navToggle.addEventListener('click', function () {
+          var open = mobileMenu.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', String(open));
+        });
+      }
+
+      var form = document.getElementById('deletionForm');
+      var box = document.getElementById('confirmationBox');
+      var fallbackMailto = document.getElementById('fallbackMailto');
+      var copyBtn = document.getElementById('copyRequestBtn');
+      var lastBodyText = '';
+
+      if (form && box && fallbackMailto) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var email = document.getElementById('delEmail').value.trim();
+          var scope = document.getElementById('delScope').value;
+          var method = document.getElementById('delMethod').value;
+          var notes = document.getElementById('delNotes').value.trim() || 'None provided';
+
+          var subject = 'SA Lingo Account Deletion Request';
+          lastBodyText = [
+            'Hi SA Lingo Privacy Team,',
+            '',
+            'Please permanently delete our SA Lingo account and/or associated data:',
+            '- Email / Account Identifier: ' + email,
+            '- Deletion Scope: ' + scope,
+            '- Sign-In Method: ' + method,
+            '- Additional Details: ' + notes,
+            '',
+            'I understand this deletion is permanent and request confirmation once completed within 30 days.'
+          ].join('\n');
+
+          var mailtoHref = 'mailto:kgahliso.maduna1@gmail.com?subject=' +
+            encodeURIComponent(subject) + '&body=' + encodeURIComponent(lastBodyText);
+
+          fallbackMailto.setAttribute('href', mailtoHref);
+          box.classList.add('visible');
+          box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          window.location.href = mailtoHref;
+        });
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          if (!lastBodyText) return;
+          var fullCopy = 'To: kgahliso.maduna1@gmail.com\nSubject: SA Lingo Account Deletion Request\n\n' + lastBodyText;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(fullCopy).then(function () {
+              copyBtn.textContent = 'Copied to Clipboard!';
+              setTimeout(function () { copyBtn.textContent = 'Copy Request Details'; }, 2400);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
